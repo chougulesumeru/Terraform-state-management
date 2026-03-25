@@ -15,4 +15,3 @@ resource "aws_dynamodb_table" "terrafomr_locks" {
     Environment = "dev"
   }
 }
-
